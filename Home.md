@@ -27,19 +27,19 @@ Create software for a community kitchen that determines how many meals to prepar
   * FR4: Mark the family as having been assigned a meal
     * NFR4: (Usability) The volunteer will be able to quickly assign meals to prevent long lines from forming
 * UC3: Manager can determine how many meals to prepare
-  * FR5: List the total number of meals still needed for the day (based on how many members are in each family not already assigned a meal)
+  * FR5: List the total number of meals still needed for the day
     * NFR5: (Usability) The system will quickly calculate how many meals are needed so the manager can dedicate more time to other matters
-  * FR6: Provide breakdown of meal types (based on allergies, dietary restrictions, etc)
+  * FR6: Provide breakdown of meal types
     * NFR6: (Safety) The breakdown will ensure the manager knows what dietary restrictions must be observed and in what quantity while planning which meals to make
 * UC4: Manager can keep track of ingredients
-  * FR7: Add ingredients with name, amount, and expiration date
+  * FR7: Add ingredients
     * NFR7: (Scalability) The system must be able to keep track of many ingredients in the event of a large donation
   * FR8: Remove ingredients
     * NFR8: (Integrity) The system will only remove selected ingredients so no ingredients accidentally go unused
-  * FR9: View list of ingredients ordered by soonest expiration date
+  * FR9: View list of ingredients
     * NFR9: (Usability) The list of ingredients will be easy to read so the manager can quickly pick out which ingredients must be used before they expire
 * UC5: Manager can keep track of families
-  * FR10: Add family members with family name, number of members, member first names, and dietary restrictions
+  * FR10: Add families
     * NFR10: (Integrity) A file that keeps track of families, family members, and dietary restrictions will be updated each time a family is added
   * FR11: Remove families
     * NFR11: (Integrity) The system will only remove selected families so that no one accidentally goes hungry or has to wait long for a meal due to software issues
