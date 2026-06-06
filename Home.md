@@ -18,11 +18,26 @@ Create software for a community kitchen that determines how many meals to prepar
 
 # Use Cases, Functional Requirements, & Non-Functional Requirements
 
-* UC1: 
-* UC2: 
-* UC3: 
-* UC4: 
-* UC5: 
+* UC1: Volunteer can view information about unassigned families
+  * FR1: Select from
+  * FR2: 
+  * NFR1: 
+* UC2: Volunteer can assign meals to families
+  * FR3: 
+  * FR4: 
+  * NFR2: 
+* UC3: Manager can determine how many meals to prepare
+  * FR5: List the total number of meals still needed for the day (based on how many members are in each family not already assigned a meal)
+  * FR6: Provide breakdown of meal types (based on allergies, dietary restrictions, etc)
+  * NFR3: 
+* UC4: Manager can keep track of ingredients
+  * FR7: Add ingredients with name, amount, and expiration date
+  * FR8: View list of ingredients ordered by soonest expiration date
+  * NFR4: 
+* UC5: Manager can keep track of families
+  * FR9: Add family members with family name, number of members, member first names, and choose dietary restrictions
+  * FR10: 
+  * NFR5: 
 
 # Constraints
 
@@ -31,7 +46,7 @@ Create software for a community kitchen that determines how many meals to prepar
 
 # Prototype
 
-
+<img width="802" height="498" alt="image" src="https://github.com/user-attachments/assets/4edb9c48-0280-4b99-8178-676f7db20398" />
 
 # Prioritization
 
