@@ -55,3 +55,10 @@ Create software for a community kitchen that determines how many meals to prepar
 
 # Prioritization
 
+**High Priority:** UC3 (FR & NFR 5-6) and UC5 (FR & NFR 10-11)
+
+Most aspects of this software depends on families being part of this system, so being able to add and remove families (UC5). Aside from this, the most important function of this software is to make sure there are enough meals for all the families, including ones with the right dietary restrictions (UC3).
+
+**Medium Priority:** UC1 (FR & NFR 1-2) and UC2 (FR & NFR 3-4)
+
+**Low Priority:** UC 4 (FR & NFR 7-9)
