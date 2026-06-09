@@ -26,10 +26,10 @@ Create software for a community kitchen that determines how many meals to prepar
 * UC3: Manager can determine how many meals to prepare
   * [FR5](https://github.com/maxgbesong/CS690-FinalProject/issues/5): List the total number of meals still needed for the day
   * [FR6](https://github.com/maxgbesong/CS690-FinalProject/issues/6): Provide breakdown of meal types
-* UC4: Manager can keep track of ingredients
+* UC4: Manager can keep track of ingredients and their expiration dates
   * [FR7](https://github.com/maxgbesong/CS690-FinalProject/issues/7): Add ingredients
   * [FR8](https://github.com/maxgbesong/CS690-FinalProject/issues/8): Remove ingredients
-  * [FR9](https://github.com/maxgbesong/CS690-FinalProject/issues/9): View list of ingredients
+  * [FR9](https://github.com/maxgbesong/CS690-FinalProject/issues/9): View list of ingredients sorted by expiration date (soonest first)
 * UC5: Manager can keep track of families
   * [FR10](https://github.com/maxgbesong/CS690-FinalProject/issues/10): Add families
   * [FR11](https://github.com/maxgbesong/CS690-FinalProject/issues/11): Remove families
