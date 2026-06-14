@@ -6,7 +6,7 @@
 
 ## UC1: Volunteer can view information about unassigned families
 
-
+<img width="381" height="593" alt="image" src="https://github.com/user-attachments/assets/d2908e11-5f47-4608-b788-7d5a98868eb4" />
 
 ## UC2: Volunteer can assign meals to families
 
