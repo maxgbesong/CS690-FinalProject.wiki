@@ -1,6 +1,6 @@
 # Domain Model
 
-
+<img width="598" height="504" alt="image" src="https://github.com/user-attachments/assets/33dd3c2c-c8e0-4196-afb5-3e10283e71ed" />
 
 # Activity Diagrams
 
