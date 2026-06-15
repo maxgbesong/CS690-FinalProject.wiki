@@ -18,7 +18,7 @@
 
 ## UC4: Manager can keep track of ingredients and their expiration dates
 
-
+<img width="553" height="745" alt="image" src="https://github.com/user-attachments/assets/b438b75f-0598-4a5e-a51c-64f966c47a28" />
 
 ## UC5: Manager can keep track of families
 
