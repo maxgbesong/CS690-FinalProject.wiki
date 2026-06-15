@@ -10,7 +10,7 @@
 
 ## UC2: Volunteer can assign meals to families
 
-
+<img width="467" height="782" alt="image" src="https://github.com/user-attachments/assets/171ad1f5-2f14-4188-8060-d88cd180a3f8" />
 
 ## UC3: Manager can determine how many meals to prepare
 
