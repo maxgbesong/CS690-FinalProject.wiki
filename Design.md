@@ -22,7 +22,7 @@
 
 ## UC5: Manager can keep track of families
 
-
+<img width="535" height="636" alt="image" src="https://github.com/user-attachments/assets/7b09ed1f-4b82-444f-b80c-be2af6c75baf" />
 
 # UI Design
 
