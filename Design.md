@@ -108,8 +108,8 @@ Select [family member name]'s dietary restrictions:
 
 > Lactose Free
 > Gluten Free
-> Vegetarian
 > Nut Free
+> Vegetarian
 > Vegan
 > Kosher
 
@@ -133,27 +133,66 @@ Select a family to remove:
 
 **Track ingredients**
 ```
+Select an option:
 
+> View available ingredients
+> Add ingredient
+> Remove ingredient
 ```
 
 **View available ingredients**
 ```
+List of ingredients ordered by soonest expiration date
 
+~Name~          ~Amount~        ~Exp Date~
+White rice      5 lbs           7/25/2026
+Green peppers   12              7/29/2026
+Butter          10 sticks       9/3/2026
+...
+
+> Back
 ```
 
 **Add ingredient**
 ```
+Input ingredient name:
 
+Input amount:
+
+Input expiration year:
+
+Input expiration month:
+
+Input expiration day:
+
+[Amount] of [Name] with expiration date [Date] has been added.
 ```
 
 **Remove ingredient**
 ```
+Select an ingredient to remove:
 
+  ~Name~          ~Amount~        ~Exp Date~
+> White rice      5 lbs           7/25/2026
+> Green peppers   12              7/29/2026
+> Butter          10 sticks       9/3/2026
 ```
 
 **Track meals**
 ```
+Total meals still needed today: 35
 
+Breakdown of meals needed by dietary restrictions:
+
+Lactose Free: 4
+Gluten Free: 5
+Nut Free: 1
+Vegetarian: 2
+Vegan: 3
+Kosher: 4
+No restrictions: 16
+
+> Back
 ```
 
 # Architecture
