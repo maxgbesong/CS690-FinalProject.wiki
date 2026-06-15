@@ -91,7 +91,11 @@ Select an option:
 
 **Manager track families**
 ```
+Select an option:
 
+> View families
+> Add family
+> Remove family
 ```
 
 **Add family**
@@ -125,6 +129,31 @@ Select a family to remove:
 > Miller
 > Smith
 ...
+```
+
+**Track ingredients**
+```
+
+```
+
+**View available ingredients**
+```
+
+```
+
+**Add ingredient**
+```
+
+```
+
+**Remove ingredient**
+```
+
+```
+
+**Track meals**
+```
+
 ```
 
 # Architecture
