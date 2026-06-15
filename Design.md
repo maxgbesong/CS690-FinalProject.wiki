@@ -14,7 +14,7 @@
 
 ## UC3: Manager can determine how many meals to prepare
 
-
+<img width="164" height="419" alt="image" src="https://github.com/user-attachments/assets/98202375-b431-4d92-8c8d-33ef26ea658a" />
 
 ## UC4: Manager can keep track of ingredients and their expiration dates
 
