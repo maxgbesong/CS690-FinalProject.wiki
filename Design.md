@@ -30,3 +30,4 @@
 
 # Architecture
 
+<img width="202" height="544" alt="image" src="https://github.com/user-attachments/assets/aaba7bb9-d955-42f6-837c-882feb3e8fc0" />
