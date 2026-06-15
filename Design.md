@@ -84,22 +84,47 @@ Confirm that all dietary restrictions have been observed before continuing.
 ```
 Select an option:
 
->
+> Track families
+> Track ingredients
+> Track meals
 ```
 
-****
-```
-
-```
-
-****
+**Manager track families**
 ```
 
 ```
 
-****
+**Add family**
+```
+Input family name:
+
+Input family member name:
+
+Select [family member name]'s dietary restrictions:
+
+> Lactose Free
+> Gluten Free
+> Vegetarian
+> Nut Free
+> Vegan
+> Kosher
+
+Add another family member?
+
+> Yes
+> No
 ```
 
+**Remove family**
+```
+Select a family to remove:
+
+> Brown
+> Davis
+> Garcia
+> Miller
+> Smith
+...
 ```
 
 # Architecture
