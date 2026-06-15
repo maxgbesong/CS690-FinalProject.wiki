@@ -26,7 +26,81 @@
 
 # UI Design
 
+**Select role**
+```
+Welcome to Elena's Community Kitchen!
 
+Please select your role:
+
+> Volunteer
+> Manager
+```
+
+**Volunteer menu**
+```
+Select an option:
+
+> View families
+> Assign meals
+```
+
+**View families**
+```
+What would you like to view?
+
+> All families
+> Unassigned families
+```
+
+**Family list**
+```
+Select a family:
+
+  ~Family Name~   ~Assigned Meal?~
+> Brown           Y
+> Davis           N
+> Garcia          N
+> Miller          Y
+> Smith           N
+...
+```
+
+**Assign meals**
+```
+Assigning meals for...
+Family: Brown
+
+Total meals needed: 6
+Gluten-free: 2
+Vegetarian: 1
+No restrictions: 3
+
+Confirm that all dietary restrictions have been observed before continuing.
+
+> Assign meals
+```
+
+**Manager menu**
+```
+Select an option:
+
+>
+```
+
+****
+```
+
+```
+
+****
+```
+
+```
+
+****
+```
+
+```
 
 # Architecture
 
