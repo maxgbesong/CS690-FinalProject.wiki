@@ -1,4 +1,4 @@
-This document walks the user through how to run the software.
+This document walks the user through how to run the application.
 
 # Running the Application
 
