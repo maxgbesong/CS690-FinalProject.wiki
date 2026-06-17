@@ -1,1 +1,58 @@
-.
+This document walks the user through how to run the software.
+
+# Running the Application
+
+1. Make sure [.NET runtime](https://dotnet.microsoft.com/en-us/download) is installed.
+2. Open a terminal window.
+3. Change directory to the Final Project folder.
+4. Run the following command in the terminal: `dotnet FinalProject.dll`
+
+# Usage
+
+You will start with a menu to select your role. Currently only the "manager" role is available. (_A "volunteer" role will be added in the next iteration._)
+
+<img width="267" height="78" alt="image" src="https://github.com/user-attachments/assets/16e62ce6-ce54-4c23-b3a9-26acf2391365" />
+
+## Manager Role
+
+Use the volunteer role to track families, meals, and ingredients (_coming soon_).
+
+<img width="121" height="75" alt="image" src="https://github.com/user-attachments/assets/3a9ac610-0bd1-45e8-a6dc-33794bb49bc5" />
+
+### Track Families
+
+Select `Track families` to view families, add families, and remove families.
+
+<img width="160" height="93" alt="image" src="https://github.com/user-attachments/assets/ed126e11-f8ea-4692-b8f2-58d096304020" />
+
+If this is your first time using this application, you will not have any families recorded yet. Select `Add family`. Input the family name (last name) of the family. Then add a family member's first name and select their dietary restrictions.
+
+<img width="283" height="172" alt="image" src="https://github.com/user-attachments/assets/3173a8df-e8d2-4c9a-a5f9-d1f896fd4cc6" />
+
+If there are more family members to add, select `Yes` at the next prompt and continue inputting the rest of the family.
+
+<img width="192" height="62" alt="image" src="https://github.com/user-attachments/assets/7ac9c75a-7872-4a7a-81e7-9533fcbc89d0" />
+
+To view the list of families currently saved, select `View families`.
+
+<img width="422" height="114" alt="image" src="https://github.com/user-attachments/assets/f42313ac-f740-4280-a02c-8ec37d344ec3" />
+
+To remove a family, select `Remove family`. Then choose a family from the list to remove.
+
+<img width="189" height="93" alt="image" src="https://github.com/user-attachments/assets/81e7b299-bca8-45d9-8095-dbd4ea670213" />
+
+Select `Back to manager menu` to return to the manager menu.
+
+### Track Meals
+
+Select `Track meals` to view the total number of meals that still need to made for the day, as well as a breakdown of each type of meal needed based on dietary restrictions.
+
+<img width="362" height="193" alt="image" src="https://github.com/user-attachments/assets/2bf61c57-dd97-451f-aee8-991675dfcf76" />
+
+### Track Ingredients
+
+(_Coming soon!_)
+
+## Volunteer Role
+
+(_Coming soon!_)
