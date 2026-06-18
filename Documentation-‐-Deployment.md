@@ -10,5 +10,5 @@ This document explains how to run and maintain the application.
 
 1. Make sure [.NET runtime](https://dotnet.microsoft.com/en-us/download) is installed.
 2. Open a terminal window.
-3. Change directory to the Final Project folder.
+3. Change directory to the FinalProject folder.
 4. Run the following command in the terminal: `dotnet FinalProject.dll`
