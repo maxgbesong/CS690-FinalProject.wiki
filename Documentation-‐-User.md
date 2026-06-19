@@ -9,9 +9,9 @@ This document walks the user through how to run the application.
 
 # Usage
 
-You will start with a menu to select your role. Currently only the "manager" role is available. (_A "volunteer" role will be added in the next iteration._)
+You will start with a menu to select your role.
 
-<img width="267" height="78" alt="image" src="https://github.com/user-attachments/assets/16e62ce6-ce54-4c23-b3a9-26acf2391365" />
+<img width="266" height="93" alt="image" src="https://github.com/user-attachments/assets/897522db-a1e7-4957-8855-c62e381916b0" />
 
 ## Manager Role
 
