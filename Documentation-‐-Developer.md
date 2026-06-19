@@ -12,7 +12,7 @@ Clone the repository using the following command: `git clone https://github.com/
 
 # Testing
 
-1. Change to the project with the following command: `cd FinalProject/FinalProject`
+1. Navigate to the solution directory.
 2. Run the tests with the following command: `dotnet test`
 
 # Running
