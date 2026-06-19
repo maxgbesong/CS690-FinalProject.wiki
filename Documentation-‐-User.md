@@ -15,7 +15,7 @@ You will start with a menu to select your role. Currently only the "manager" rol
 
 ## Manager Role
 
-Use the volunteer role to track families, meals, and ingredients (_coming soon_).
+Use the manager role to track families, meals, and ingredients (_coming soon_).
 
 <img width="121" height="75" alt="image" src="https://github.com/user-attachments/assets/3a9ac610-0bd1-45e8-a6dc-33794bb49bc5" />
 
@@ -35,7 +35,7 @@ If there are more family members to add, select `Yes` at the next prompt and con
 
 To view the list of families currently saved, select `View families`.
 
-<img width="422" height="114" alt="image" src="https://github.com/user-attachments/assets/f42313ac-f740-4280-a02c-8ec37d344ec3" />
+<img width="490" height="128" alt="image" src="https://github.com/user-attachments/assets/9abb5077-dc8d-4d22-86ee-35f443ba24e0" />
 
 To remove a family, select `Remove family`. Then choose a family from the list to remove.
 
@@ -55,4 +55,18 @@ Select `Track meals` to view the total number of meals that still need to made f
 
 ## Volunteer Role
 
-(_Coming soon!_)
+Use the volunteer role to view families and assign them meals.
+
+<img width="124" height="76" alt="image" src="https://github.com/user-attachments/assets/f7cd97dc-5b22-4f85-961e-62e3dc624226" />
+
+To view the list of families currently saved, select `View families`.
+
+<img width="490" height="128" alt="image" src="https://github.com/user-attachments/assets/9abb5077-dc8d-4d22-86ee-35f443ba24e0" />
+
+To assign meals to a family, select `Assign meals`.
+
+<img width="121" height="95" alt="image" src="https://github.com/user-attachments/assets/8a272f84-3adb-4c59-8f6f-0b9f991bd369" />
+
+Then select which family you will assign meals to. Make sure to confirm that the correct dietary restrictions have been observed before selecting `Assign meals`.
+
+<img width="531" height="199" alt="image" src="https://github.com/user-attachments/assets/f7c777c9-ad71-4a08-b7e4-170471da06ae" />
