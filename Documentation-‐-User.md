@@ -51,7 +51,23 @@ Select `Track meals` to view the total number of meals that still need to made f
 
 ### Track Ingredients
 
-(_Coming soon!_)
+Select `Track ingredients` to view ingredients, add ingredients, and remove ingredients.
+
+<img width="159" height="92" alt="image" src="https://github.com/user-attachments/assets/76e2d4bf-6ead-4a69-bc5e-47276a5663a6" />
+
+If this is your first time using the application, you will not have any ingredients recorded yet. Select `Add ingredient`. Input the ingredient's name, amount (which can include units), and expiration date (year, month, day).
+
+<img width="270" height="77" alt="image" src="https://github.com/user-attachments/assets/96804fb1-e5bc-44bb-b566-3abc78a21a94" />
+
+To view the list of ingredients currently saved, select `View ingredients`. This will display the ingredients ordered by soonest expiration date.
+
+<img width="240" height="97" alt="image" src="https://github.com/user-attachments/assets/6bfd67a9-7e49-404a-9702-78ef8cae77c3" />
+
+To remove an ingredient, select `Remove ingredient`. Then choose an ingredient from the list to remove.
+
+<img width="225" height="81" alt="image" src="https://github.com/user-attachments/assets/c7181d87-5d4e-48f3-977b-6e44384d2b60" />
+
+Select `Back to manager menu` to return to the manager menu.
 
 ## Volunteer Role
 
